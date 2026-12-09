@@ -13,7 +13,7 @@ Running several pi agents side by side makes it easy to type a prompt into the w
 
 ```
  ████████████████████████████████████████████████████████████
- ██     一═デ︻  COBALT FOX  ︻デ═一                          ██
+ ██               一═デ︻  COBALT FOX  ︻デ═一               ██
  ████████████████████████████████████████████████████████████
 ```
 
@@ -26,7 +26,7 @@ pi install npm:pi-who-am-i
 Or straight from GitHub:
 
 ```bash
-pi install git:github.com/<your-username>/pi-who-am-i
+pi install git:github.com/ltsmohsen/pi-who-am-i
 ```
 
 Start pi as usual. The banner appears automatically.
@@ -62,20 +62,6 @@ The name is stored in the session file as a custom entry. It is not sent to the 
 - **Same folder, several agents?** Names are random, so each agent still gets its own identity. Use `/agent <name>` or `PI_AGENT_NAME` when you want meaningful names.
 - Some decorations use combining characters (the butterfly) or wide characters (the gun). Terminals and fonts differ in how they measure these, so the banner may look one cell off in some setups.
 - The extension only runs in the interactive TUI. It does nothing in non-interactive modes.
-
-## Troubleshooting
-
-**Nothing shows up.** Run it directly to see load errors:
-
-```bash
-pi -e path/to/pi-who-am-i
-```
-
-Then run `/reload` or restart pi. If you previously copied `agent-id.ts` into `~/.pi/agent/extensions/`, remove it so two copies don't load.
-
-**I can't type.** The overlay may be holding focus on your pi version. Please open an issue with your pi version.
-
-**The background color didn't reset.** Your terminal may not support OSC 111. Reset it from your terminal's settings, or open a new window.
 
 ## Uninstall
 
