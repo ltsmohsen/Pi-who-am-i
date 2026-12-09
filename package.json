@@ -1,0 +1,15 @@
+{
+  "name": "pi-who-am-i",
+  "version": "1.0.0",
+  "description": "Fixed 3-line banner, random names and terminal tint so you always know which pi agent you're talking to",
+  "keywords": ["pi-package", "pi-extension"],
+  "license": "MIT",
+  "files": ["extensions", "README.md", "LICENSE"],
+  "pi": {
+    "extensions": ["./extensions/index.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  }
+}
